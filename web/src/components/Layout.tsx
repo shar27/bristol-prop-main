@@ -9,8 +9,8 @@ function Brand() {
     <Link className="brand" to="/" aria-label="Bristol Property Maintenance, home">
       <LogoMark />
       <span>
-        <b>Property Inspections</b>
-        <small>UK</small>
+        <b>Bristol Property</b>
+        <small>Maintenance</small>
       </span>
     </Link>
   );
@@ -36,7 +36,7 @@ function Header({ pathname }: { pathname: string }) {
       <div className="top">
         <div className="wrap">
           <span>
-            Inspection reports across the UK · Fully insured<span className="hide-sm"> · Open 8am–8pm, 7 days</span>
+            Property maintenance in Bristol, Bath and the surrounding areas · Free quotes<span className="hide-sm"> · Open 8am–8pm, 7 days</span>
           </span>
           <span>
             <a href={`tel:${TEL}`}>{PHONE}</a>
@@ -62,7 +62,7 @@ function Header({ pathname }: { pathname: string }) {
             </ul>
           </nav>
           <Link className="btn btn-primary nav-cta" to={BOOK}>
-            Book an inspection
+            Get a free quote
           </Link>
           <button className="burger" aria-expanded={open} aria-controls="mobile-nav" aria-label="Menu" onClick={() => setOpen((o) => !o)}>
             <Icon name="menu" />
@@ -75,7 +75,7 @@ function Header({ pathname }: { pathname: string }) {
             </Link>
           ))}
           <Link to={BOOK}>
-            <strong>Book an inspection</strong>
+            <strong>Get a free quote</strong>
           </Link>
         </nav>
       </header>
@@ -91,19 +91,12 @@ function Footer({ onCookieSettings }: { onCookieSettings: () => void }) {
           <div>
             <Brand />
             <p style={{ marginTop: "1rem", maxWidth: "34ch" }}>
-              Property inspection reports, repairs and maintenance for letting agents, solicitors, landlords and businesses across the UK.
+              Property repairs and maintenance for landlords, letting agents, businesses and homeowners in Bristol, Bath and the surrounding areas.
             </p>
           </div>
           <div>
             <p className="fh">Services</p>
             <ul>
-              <li><Link to="/property-inspection-reports">Property inspection reports</Link></li>
-              <li><Link to="/inspection-reports-for-letting-agents">For letting agents</Link></li>
-              <li><Link to="/inspection-reports-for-solicitors">For solicitors</Link></li>
-              <li><Link to="/court-of-protection-property-inspection-report">Court of Protection</Link></li>
-              <li><Link to="/mid-tenancy-inspection-report">Mid-tenancy inspections</Link></li>
-              <li><Link to="/void-property-inspections">Void inspections</Link></li>
-              <li><Link to="/property-condition-report">Condition reports</Link></li>
               <li><Link to="/#services">Repairs &amp; maintenance</Link></li>
               <li><Link to="/landlords">Landlords &amp; guaranteed rent</Link></li>
               <li><Link to="/commercial">Commercial</Link></li>
@@ -115,7 +108,6 @@ function Footer({ onCookieSettings }: { onCookieSettings: () => void }) {
               <li><Link to="/#how">How it works</Link></li>
               <li><Link to="/#work">Recent work</Link></li>
               <li><Link to="/areas/">Areas we cover</Link></li>
-              <li><Link to="/blog/">Guides</Link></li>
               <li><Link to="/#faq">FAQs</Link></li>
             </ul>
           </div>

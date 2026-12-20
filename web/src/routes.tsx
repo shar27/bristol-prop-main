@@ -26,7 +26,7 @@ export const routes: AppRoute[] = [
   ...INSPECT_PAGES.map((c, i) => ({ url: c.url, element: <InspectPage c={c} index={i} /> })),
   { url: "/areas/", element: <AreasPage /> },
   ...TOWNS.map((t) => ({ url: townPath(t.slug), element: <CityPage t={t} /> })),
-  { url: "/blog/", element: <BlogIndexPage /> },
+  ...(POSTS.length ? [{ url: "/blog/", element: <BlogIndexPage /> }] : []),
   ...POSTS.map((p) => ({ url: `/blog/${p.slug}/`, element: <BlogPostPage post={p} /> })),
 ];
 

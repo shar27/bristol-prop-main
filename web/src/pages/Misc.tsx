@@ -56,7 +56,7 @@ export function PrivacyPage() {
           <p>Bristol Property Maintenance is a trading name of Swift UK Property Investments Ltd (company number 15244665). We are the controller of personal data collected on this website and through our work. Contact: <a href={`mailto:${EMAIL}`}>{EMAIL}</a> or {PHONE}.</p>
           <h2>What we collect and why</h2>
           <p>When you send an enquiry we collect your name, phone number, email, postcode and your message. We use this only to reply, quote and carry out work you ask for. Our lawful basis is taking steps at your request before a contract, and our legitimate interest in running our business.</p>
-          <p>When we carry out an inspection we also record details of the property, such as its address, photographs and written findings, and the name and contact details of the person who instructed us. We use these to produce the report and send it to the person who asked for it, and to keep an accurate record of the work.</p>
+          <p>When we visit a property we also record details of the property, such as its address, photographs and written findings, and the name and contact details of the person who instructed us. We use these to produce the report and send it to the person who asked for it, and to keep an accurate record of the work.</p>
           <h2>Who sees it</h2>
           <p>Enquiries are delivered to us by email through our email service provider (Resend). This website is hosted by Cloudflare. Reports are sent to the person or organisation that instructed us, and we do not sell your data or use it for third-party marketing. Some of these providers process data outside the UK, under the safeguards required by UK data protection law.</p>
           <h2>How long we keep it</h2>

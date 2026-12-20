@@ -50,7 +50,7 @@ export function CityPage({ t }: { t: Town }) {
         <h1>Property maintenance in {n}</h1>
         <p className="lead">Repairs, upkeep and turnarounds for landlords, agents, businesses and homeowners across all of {n} and the surrounding areas. Free quotes, fully insured.</p>
         <div className="cta-row" style={{ marginTop: "1.5rem" }}>
-          <a className="btn btn-primary" href="#quote">Book an inspection report in {n}</a>
+          <a className="btn btn-primary" href="#quote">Get a free quote in {n}</a>
           <CallButton />
         </div>
       </ReportHero>
@@ -58,14 +58,14 @@ export function CityPage({ t }: { t: Town }) {
       <section className="section alt">
         <div className="wrap split">
           <div>
-            <p className="eyebrow">Property inspection reports</p>
-            <h2>Inspection reports in {n}</h2>
-            <p>We inspect and photograph properties in {n} for letting agents and solicitors, and write up every finding in a clear numbered report.</p>
-            <p><a className="btn btn-primary" href="#quote">Book your next property inspection report</a></p>
+            <p className="eyebrow">Repairs &amp; maintenance</p>
+            <h2>Repairs and upkeep in {n}</h2>
+            <p>From a dripping tap to a full turnaround, we look after homes, rentals and commercial buildings in {n}. Tell us what needs doing and we’ll quote before we start.</p>
+            <p><a className="btn btn-primary" href="#quote">Get your free quote</a></p>
           </div>
           <div>
-            <CheckList items={["Periodic, mid-tenancy and void inspections", "Court of Protection and client property reports", "Repairs quoted from the same findings"]} />
-            <p><Link to="/property-inspection-reports"><strong>What is in a report →</strong></Link></p>
+            <CheckList items={["Handyman, plumbing, electrical and decorating", "Landlord and letting agent turnarounds", "Quotes before we start, no obligation"]} />
+            <p><Link to="/landlords"><strong>Landlord services →</strong></Link></p>
           </div>
         </div>
       </section>
@@ -121,7 +121,7 @@ export function CityPage({ t }: { t: Town }) {
             </ul>
           </div>
           <div className="form-card">
-            <QuoteForm idp="q" title={`Book an inspection or request a quote in ${n}`} sub="Include the property postcode so we can confirm cover." btn="Send my request" pre="Property inspection report" more="Property address and anything we should know" />
+            <QuoteForm idp="q" title={`Request a free quote in ${n}`} sub="Include the property postcode so we can confirm cover." btn="Send my request" pre="Handyman / general repairs" more="Property address and anything we should know" />
           </div>
         </div>
       </section>

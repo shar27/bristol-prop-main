@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { PHONE } from "../content";
 
 interface Msg { role: "user" | "assistant"; content: string }
-const HELLO: Msg = { role: "assistant", content: "Hi, I'm the Bristol Property Maintenance assistant (an AI). I can answer questions about our inspection reports and repairs, or take your details so the team can send a free quote. What can I help with?" };
+const HELLO: Msg = { role: "assistant", content: "Hi, I'm the Bristol Property Maintenance assistant (an AI). I can answer questions about our repairs and maintenance, or take your details so the team can send a free quote. What can I help with?" };
 
 /** A small chat helper on the home page. Rendered only in the browser, so the prerendered HTML is unaffected. */
 export function ChatWidget() {
