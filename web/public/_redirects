@@ -1,0 +1,10 @@
+# Old Bristol site URLs: handyman, clearance, joinery and finance pages now point at the closest property maintenance page
+/thankyou /thank-you 301
+/clearance /bristol-property-maintenance 301
+/clearance/get-quote /bristol-property-maintenance 301
+/joinery /bristol-property-maintenance 301
+/zero-percent-finance /bristol-property-maintenance 301
+/bedminster-handyman /bedminster-property-maintenance 301
+/bristol-city-centre-handyman /bristol-property-maintenance 301
+/clifton-handyman /clifton-property-maintenance 301
+/st-apollonia-handyman /bristol-property-maintenance 301

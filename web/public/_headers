@@ -1,0 +1,18 @@
+# Applied to every page and file
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+
+# Pages: check for updates quickly
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+# Built JS and CSS have a hash in the filename, so they never change
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Images: one month
+/img/*
+  Cache-Control: public, max-age=2592000
