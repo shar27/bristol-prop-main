@@ -43,6 +43,7 @@ export default function LandlordsPage() {
             <article className="card"><Ico name="roller" /><h3>Turnaround &amp; decorating</h3><p>Painting, minor repairs and refreshes that get the property back on the market quickly.</p></article>
             <article className="card"><Ico name="wrench" /><h3>Reactive repairs</h3><p>Plumbing, electrical, joinery and general repairs when a tenant reports an issue.</p></article>
           </div>
+          <p style={{ marginTop: "1.5rem" }}>Need a record of how a rented property is being kept? Our sister business, Property Inspections UK, writes <a href="https://propertyinspectionsuk.co.uk/property-inspection-report-bristol" rel="noopener">property inspection reports in Bristol</a>, with a photo and number for every finding.</p>
         </div>
       </section>
       <section className="section dark" id="quote">
