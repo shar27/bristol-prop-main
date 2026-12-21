@@ -9,6 +9,8 @@ export default {
       return request.method === "POST" ? onRequestPost({ request, env }) : onRequest();
     }
     if (pathname === "/api/chat") return request.method === "POST" ? chat.onRequestPost({ request, env }) : chat.onRequest({ request, env });
+    // The old site used /Landlords (capital L) and Google still has it indexed; paths are case-sensitive here.
+    if (pathname === "/Landlords") return Response.redirect(new URL("/landlords", request.url).href, 301);
     return env.ASSETS.fetch(request);
   },
 };
